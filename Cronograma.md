@@ -14,9 +14,9 @@
         </tr>
         <tr>
             <td>2</td>
-            <td>xxxxxxxx</td>
-            <td>xxxxxxxx</td>
-            <td>xxxxxxxx</td>
+            <td>22/11/2020</td>
+            <td>27/11/2020</td>
+            <td>Criar as telas da aplicação</td>
         </tr>
         <tr>
             <td>3</td>

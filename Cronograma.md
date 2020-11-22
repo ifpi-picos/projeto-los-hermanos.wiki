@@ -20,9 +20,9 @@
         </tr>
         <tr>
             <td>3</td>
-            <td>xxxxxxxx</td>
-            <td>xxxxxxxx</td>
-            <td>xxxxxxxx</td>
+            <td>29/11/2020</td>
+            <td>05/12/2020</td>
+            <td>Criação da logica da aplicação e integrações necessárias</td>
         </tr>
         <tr>
             <td>4</td>

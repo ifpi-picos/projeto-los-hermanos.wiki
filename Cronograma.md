@@ -12,6 +12,7 @@
             <td>20/10/2020</td>
             <td>23/10/2020</td>
             <td>Criar um documento com visão</br> geral do sistema.</td>
+            <td>Feito</td>
         </tr>
         <tr>
             <td>2</td>

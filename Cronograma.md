@@ -5,6 +5,7 @@
             <th>Início</th>
             <th>Entrega</th>
             <th>Atividade</th>
+            <th>Status</th>
         </tr>
         <tr>
             <td>1</td>

@@ -19,6 +19,7 @@
             <td>22/11/2020</td>
             <td>27/11/2020</td>
             <td>Criar as telas da aplicação</td>
+            <td>Em andamento</td>
         </tr>
         <tr>
             <td>3</td>

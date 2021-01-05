@@ -3,5 +3,5 @@
 * Interativo.
 * Responsivo;
 * inserir e ver informações;
-* fazer cadastro para publicar.
+* fazer login para publicar.
 

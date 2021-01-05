@@ -24,7 +24,7 @@
         <tr>
             <td>3</td>
             <td>29/11/2020</td>
-            <td>05/12/2020</td>
+            <td>08/01/2021</td>
             <td>Criação da logica da aplicação e integrações necessárias</td>
             <td>Em Andamento</td>
         </tr>
